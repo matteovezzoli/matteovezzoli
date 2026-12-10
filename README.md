@@ -1,8 +1,6 @@
 # Hi, I'm Matteo 👋
 
-Football Data Scientist based in Milan, Italy. I turn event, tracking and body pose data into tactical insights and scouting tools, with one recurring question: **how much of a player's output is his own, and how much comes from his team?**
-
-M.Sc. in Statistics (110/110 cum laude) · Postgraduate in Sports Analytics at Barça Innovation Hub (9.8/10) · Co-author of a paper on [arXiv](https://arxiv.org/abs/2612.07826)
+Data scientist based in Milan, Italy, working on football analytics.
 
 ---
 
